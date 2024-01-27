@@ -3,4 +3,4 @@ Sidebar?
 With lines?
 
 
-[abc]()
+[abc](https://github.com/SkillGG/shiritori/wiki#abc)
